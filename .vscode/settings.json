@@ -1,0 +1,5 @@
+{
+  "java.project.referencedLibraries": [
+    "hadoop-3.2.1/**/*.jar"
+  ]
+}
